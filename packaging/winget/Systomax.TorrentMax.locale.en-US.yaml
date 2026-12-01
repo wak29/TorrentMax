@@ -1,0 +1,24 @@
+PackageIdentifier: Systomax.TorrentMax
+PackageVersion: 3.0.10
+PackageLocale: en-US
+Publisher: Systomax Technologies
+PublisherUrl: https://torrentmax.us.ci
+PublisherSupportUrl: https://github.com/wak29/TorrentMax/issues
+PrivacyUrl: https://torrentmax.us.ci/privacy.php
+Author: Systomax Technologies
+PackageName: TorrentMax
+PackageUrl: https://torrentmax.us.ci
+License: Proprietary
+Copyright: Copyright (c) 2026 Systomax Technologies
+ShortDescription: Fast, ad-free BitTorrent client for Windows.
+Description: TorrentMax is a fast, ad-free BitTorrent client for Windows with a focused interface, dark mode, remote access, RSS feeds, and built-in media playback.
+Tags:
+  - bittorrent
+  - torrent
+  - torrent-client
+  - p2p
+  - file-sharing
+  - privacy
+ReleaseNotesUrl: https://github.com/wak29/TorrentMax/releases/tag/v3.0.10
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
