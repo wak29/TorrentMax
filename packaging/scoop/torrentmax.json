@@ -1,0 +1,21 @@
+{
+  "version": "3.0.10",
+  "description": "Fast, ad-free BitTorrent client for Windows.",
+  "homepage": "https://torrentmax.us.ci",
+  "license": "Proprietary",
+  "url": "https://github.com/wak29/TorrentMax/releases/download/v3.0.10/TorrentMax-Portable-3.0.10.exe#/TorrentMax.exe",
+  "hash": "A318BFC3C54C7700BDA321E170C88B384B460E130A57DAFE8F8847145EDCE731",
+  "bin": "TorrentMax.exe",
+  "shortcuts": [
+    [
+      "TorrentMax.exe",
+      "TorrentMax"
+    ]
+  ],
+  "checkver": {
+    "github": "https://github.com/wak29/TorrentMax"
+  },
+  "autoupdate": {
+    "url": "https://github.com/wak29/TorrentMax/releases/download/v$version/TorrentMax-Portable-$version.exe#/TorrentMax.exe"
+  }
+}
