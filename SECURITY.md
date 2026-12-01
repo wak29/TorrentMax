@@ -14,4 +14,8 @@ https://github.com/wak29/TorrentMax/security/advisories/new
 
 Include the affected version, steps to reproduce, and the potential impact. We aim to acknowledge reports within 72 hours.
 
-If private reporting is unavailable, contact Systomax Technologies through https://torrentmax.us.ci.
+If private reporting is unavailable, contact [Systomax Technologies](https://systomax.com).
+
+---
+
+Built by [Systomax Technologies](https://systomax.com).
