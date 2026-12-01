@@ -3,7 +3,7 @@
 [![Latest release](https://img.shields.io/github/v/release/wak29/TorrentMax)](https://github.com/wak29/TorrentMax/releases/latest)
 [![Verify release](https://github.com/wak29/TorrentMax/actions/workflows/verify-release.yml/badge.svg)](https://github.com/wak29/TorrentMax/actions/workflows/verify-release.yml)
 
-TorrentMax is a fast, ad-free BitTorrent client for Windows, built by Systomax Technologies.
+TorrentMax is a fast, ad-free BitTorrent client for Windows, built by [Systomax Technologies](https://systomax.com).
 
 ## Download
 
@@ -54,3 +54,7 @@ See [SECURITY.md](SECURITY.md) for vulnerability reporting.
 ## License
 
 TorrentMax is proprietary software. All rights reserved. This repository hosts release binaries, documentation, and the issue tracker only; it does not grant a license to the source code.
+
+---
+
+Built by [Systomax Technologies](https://systomax.com).
