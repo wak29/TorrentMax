@@ -1,0 +1,31 @@
+name: Verify release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to verify
+        required: true
+        default: v3.0.10
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          mkdir -p release-assets
+          gh release download "$TAG" --dir release-assets --repo "$GITHUB_REPOSITORY"
+
+      - name: Verify SHA-256 checksums
+        run: |
+          cd release-assets
+          sha256sum -c SHA256SUMS.txt
