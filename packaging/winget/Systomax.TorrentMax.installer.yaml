@@ -1,0 +1,21 @@
+PackageIdentifier: Systomax.TorrentMax
+PackageVersion: 3.0.10
+InstallerType: nullsoft
+Scope: user
+InstallModes:
+  - interactive
+  - silent
+UpgradeBehavior: install
+ReleaseDate: 2026-12-01
+AppsAndFeaturesEntries:
+  - DisplayName: TorrentMax
+    Publisher: Systomax Technologies
+    DisplayVersion: 3.0.10
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/wak29/TorrentMax/releases/download/v3.0.10/TorrentMax-Setup-3.0.10.exe
+    InstallerSha256: F0CF411231BD1A57F544297EE9F53A6A81556D37CFC9D9EB8694A4311D854816
+    InstallerSwitches:
+      Silent: /S
+ManifestType: installer
+ManifestVersion: 1.6.0
