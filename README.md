@@ -43,7 +43,7 @@ The portable build needs no installation.
 
 ## Features
 
-- Fast BitTorrent downloads
+- Fast BitTorrent downloads at Full Speed no artificial throttle
 - Clean, focused interface with dark mode
 - No ads
 - Remote access
