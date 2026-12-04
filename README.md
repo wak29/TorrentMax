@@ -5,6 +5,17 @@
 
 TorrentMax is a fast, ad-free BitTorrent client for Windows, built by [Systomax Technologies](https://systomax.com).
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/dashboard.png" alt="TorrentMax dashboard with downloads and transfer stats" width="49%">
+  <img src="docs/screenshots/add-torrent.png" alt="Adding a magnet link in TorrentMax" width="49%">
+</p>
+<p align="center">
+  <img src="docs/screenshots/player.png" alt="TorrentMax built-in media player" width="49%">
+  <img src="docs/screenshots/settings.png" alt="TorrentMax connection settings" width="49%">
+</p>
+
 ## Download
 
 Get the latest Windows build from the [Releases page](https://github.com/wak29/TorrentMax/releases/latest).
